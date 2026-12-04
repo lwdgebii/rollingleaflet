@@ -38,18 +38,37 @@ void fibonacci_sum() {
     (void)acc;
 }
 
+void geometric_sum() {
+    int acc = 0;
+    int term = 1;
+    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
+    (void)acc;
+}
+
+void digit_product() {
+    int n = 2345;
+    int product = 1;
+    while (n > 0) {
+        product *= (n % 10);
+        n /= 10;
+    }
+    (void)product;
+}
+
 extern "C" int lucid_marble();
-extern "C" void radiant_harbor();
-extern "C" void eager_boulder();
-extern "C" void cedar_canyon();
+extern "C" void silver_kite();
+extern "C" void misty_bridge();
+extern "C" void brisk_canyon();
 
 int main() {
     parity_count();
     is_palindrome();
     arithmetic_sum();
     fibonacci_sum();
-    radiant_harbor();
-    eager_boulder();
-    cedar_canyon();
+    geometric_sum();
+    digit_product();
+    silver_kite();
+    misty_bridge();
+    brisk_canyon();
     return lucid_marble();
 }
